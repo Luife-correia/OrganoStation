@@ -57,7 +57,7 @@ export const jogos: JogoInterface[] = [
             value: "Action-adventure",
             jogos: []
         },
-        imagem: "https://th.bing.com/th/id/R.72e20001a12a26a8463ee3f8b6a9b5f2?rik=PltA6%2bqOM26yQA&pid=ImgRaw&r=0"
+        imagem: "https://greenhillszone.com/wp-content/uploads/2012/04/shadow-of-the-colossus-box-art-pal.jpg"
     },
     {
         nome: "Devil May Cry",
@@ -68,7 +68,7 @@ export const jogos: JogoInterface[] = [
             value: "Hack and Slash",
             jogos: []
         },
-        imagem: "https://th.bing.com/th/id/R.1d44a01baba8c2de69642b07f93b2fec?rik=7gQekbHgcABifg&pid=ImgRaw&r=0"
+        imagem: "https://upload.wikimedia.org/wikipedia/pt/7/7d/Devil_May_Cry_-_North-american_cover.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
     },
     {
         nome: "Devil May Cry 3",
@@ -211,7 +211,7 @@ export const jogos: JogoInterface[] = [
             value: "Racing",
             jogos: []
         },
-        imagem: "https://gamefaqs.gamespot.com/a/box/3/0/0/58300_front.jpg"
+        imagem: "https://m.media-amazon.com/images/I/81xTZa6GBUL._AC_UF1000,1000_QL80_.jpg"
     },
     {
         nome: "Need for Speed: Underground 2",
@@ -277,7 +277,7 @@ export const jogos: JogoInterface[] = [
             value: "RPG",
             jogos: []
         },
-        imagem: "https://th.bing.com/th/id/R.15473bd957f32ec32baa0ae0a4f135b1?rik=DhZRbXr2vk6HBg&pid=ImgRaw&r=0"
+        imagem: "https://i.pinimg.com/736x/64/c1/4b/64c14bb6cc02bd4b16c10324dd32ba77.jpg"
     },
     {
         nome: "X-Men: Legends II - Rise of Apocalypse",
@@ -299,7 +299,7 @@ export const jogos: JogoInterface[] = [
             value: "RPG",
             jogos: []
         },
-        imagem: "https://th.bing.com/th/id/R.196c6537ad0492796d0ab67567023aef?rik=icVKUpyVaSM5Zg&pid=ImgRaw&r=0"
+        imagem: "https://images.tcdn.com.br/img/img_prod/1087887/kingdom_hearts_2_ps2_midia_fisica_usado_1651_1_f20a613a65783af8f5c9d11f63c93029.jpg"
     },
     {
         nome: "Persona 4",
@@ -398,7 +398,7 @@ export const jogos: JogoInterface[] = [
             value: "First-person shooter",
             jogos: []
         },
-        imagem: "https://th.bing.com/th/id/R.aa14f93822bebded327532b0cb4359df?rik=XaZAC2uAuWfkYA&pid=ImgRaw&r=0"
+        imagem: "https://i.pinimg.com/736x/30/3a/77/303a77c30ca2e85ba099c01cb37785c9.jpg"
     },
     {
         nome: "Star Wars: Battlefront II",
